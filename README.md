@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Daniel 👋
+# Hi, I'm Daniel 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Development+Student;Building+web+and+desktop+applications;Exploring+AI+and+LLM+integration;Learning+by+building+real+projects" alt="Typing SVG" />
 
@@ -10,13 +10,13 @@
 
 **Software Development Student · Backend & Full-Stack Development · Practical AI**
 
-📍 ROC Nijmegen, Netherlands
+🎓 ROC Nijmegen, Netherlands
 
 </div>
 
 ---
 
-## 👋 About Me
+##  About Me
 
 <img src="assets/pixel-bot-wave.gif" align="right" alt="Pixel art robot waving hello" />
 
@@ -24,14 +24,14 @@ I'm a third-year Software Development student at ROC Nijmegen in the Netherlands
 
 I've worked on web applications, standalone desktop software, API integrations, and AI-powered tools. I also completed a software development internship at **Rouse2Action**, where I worked on the company's website and collaborated directly with the product owner.
 
-- 🎓 Studying Software Development (MBO Level 4)
-- 💻 Working with PHP/Laravel, C#, Java, JavaScript, and Python
-- 🤖 Exploring local LLMs and practical AI applications
-- 🧩 Interested in backend development and full-stack applications
-- 🌱 Always learning, experimenting, and improving my code
-- 🤝 Open to connecting with developers and exploring opportunities
+-  Studying Software Development (MBO Level 4)
+-  Working with PHP/Laravel, C#, Java, JavaScript, and Python
+-  Exploring local LLMs and practical AI applications
+-  Interested in backend development and full-stack applications
+-  Always learning, experimenting, and improving my code
+-  Open to connecting with developers and exploring opportunities
 
-## 🛠️ Technologies & Tools
+##  Technologies & Tools
 
 <div align="center">
 
@@ -85,17 +85,7 @@ This experience helped me develop both my technical skills and my ability to com
 
 ---
 
-## 🌱 Currently Improving
-
-- Backend development and application architecture
-- API design and integration
-- AI and local LLM applications
-- Writing clean, maintainable code
-- Building practical projects and learning from feedback
-
----
-
-## 📊 GitHub Activity
+##  GitHub Activity
 
 <div align="center">
 
@@ -110,17 +100,16 @@ This experience helped me develop both my technical skills and my ability to com
 
 ---
 
-## 📫 Get in Touch
+##  Get in Touch
 
-- 📧 **Email:** [daniel.d.orlowski@gmail.com](mailto:daniel.d.orlowski@gmail.com)
-- 💻 **GitHub:** [@OrlowskiDaniel](https://github.com/OrlowskiDaniel)
+-  **Email:** [daniel.d.orlowski@gmail.com](mailto:daniel.d.orlowski@gmail.com)
+-  **GitHub:** [@OrlowskiDaniel](https://github.com/OrlowskiDaniel)
 
 <div align="center">
 
-<img src="assets/pixel-dev-walk.gif" alt="Pixel art developer walking" />
-<img src="assets/pixel-cat-walk.gif" alt="Pixel art cat walking" />
+<img src="assets/pixel-cat-scene.gif" alt="Pixel art cat walking, napping, waking up and walking on" />
 
-*Thanks for visiting my profile! Feel free to explore my repositories and follow along as I keep learning and building.* 🚀
+*Thanks for visiting my profile! Feel free to explore my repositories and follow along as I keep learning and building.* 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:58A6FF&height=100&section=footer" width="100%" alt="" />
 

@@ -18,6 +18,8 @@
 
 ## 👋 About Me
 
+<img src="assets/pixel-bot-wave.gif" align="right" alt="Pixel art robot waving hello" />
+
 I'm a third-year Software Development student at ROC Nijmegen in the Netherlands. I'm interested in backend development, application architecture, and building software that solves real problems.
 
 I've worked on web applications, standalone desktop software, API integrations, and AI-powered tools. I also completed a software development internship at **Rouse2Action**, where I worked on the company's website and collaborated directly with the product owner.
@@ -39,58 +41,33 @@ I've worked on web applications, standalone desktop software, API integrations, 
 
 ### Frameworks & Application Development
 
-<img src="https://skillicons.dev/icons?i=laravel,react,vue,nextjs,dotnet&perline=5" alt="Frameworks and application development" />
+<img src="https://skillicons.dev/icons?i=laravel,react,vue,nextjs,dotnet,nodejs,tailwind&perline=7" alt="Frameworks and application development" />
 
 ### AI & Backend Services
 
 <img src="https://skillicons.dev/icons?i=ollama,supabase,firebase&perline=3" alt="AI and backend services" />
 
+### Databases & DevOps
+
+<img src="https://skillicons.dev/icons?i=mysql,docker,yaml&perline=3" alt="Databases and DevOps" />
+
+### Game Development
+
+<img src="https://skillicons.dev/icons?i=godot&perline=1" alt="Game development" />
+
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&perline=4" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman&perline=5" alt="Development tools" />
+
+### Operating Systems
+
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,kali&perline=4" alt="Operating systems" />
+
+### Design & Documentation
+
+<img src="https://skillicons.dev/icons?i=figma,obsidian&perline=2" alt="Design and documentation" />
 
 </div>
-
----
-
-## 🚀 Featured Projects
-
-### 🌍 [Geoprofs Project](https://github.com/OrlowskiDaniel/geoprofs-project)
-**C# · WPF · Laravel · React**
-
-A collaborative school project developed by a team of five. I was responsible for the standalone WPF application and also contributed to testing the Laravel API used by the React frontend.
-
-*Focus: desktop development, API integration, and teamwork.*
-
-### 🤖 Projectenplaats AI Tool
-**Python · Ollama · Large Language Models**
-
-An AI tool designed to generate structured descriptions for project placements. It uses a locally running language model and prompt engineering to produce organized JSON output.
-
-*Focus: practical AI integration, prompt engineering, and structured data.*
-
-> This project is not currently public. I'll add a repository link when a shareable public version is available.
-
-### 🎵 [Synth 2.1](https://github.com/OrlowskiDaniel/Synth-2.1)
-**C# · CLI**
-
-A command-line music player built with a focus on clean, organized code architecture. Developed as a collaborative project.
-
-*Focus: C# application development and code organization.*
-
-### 🃏 [Blackjack Course](https://github.com/OrlowskiDaniel/Blackjack-course)
-**C# · Windows Forms**
-
-A blackjack simulation designed to help beginner dealers learn the game from the dealer's perspective.
-
-*Focus: desktop applications and implementing game logic.*
-
-### 🎮 [World Battle](https://github.com/OrlowskiDaniel/skill-heros-card-app)
-**PHP · Laravel**
-
-A 1-versus-1 web game where players compete to guess a secret word. Built entirely with Laravel, including the game logic for determining the outcome.
-
-*Focus: web application development, game logic, and backend development with Laravel.*
 
 ---
 
@@ -140,7 +117,8 @@ This experience helped me develop both my technical skills and my ability to com
 
 <div align="center">
 
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="38" alt="Animated coding icon" />
+<img src="assets/pixel-dev-walk.gif" alt="Pixel art developer walking" />
+<img src="assets/pixel-cat-walk.gif" alt="Pixel art cat walking" />
 
 *Thanks for visiting my profile! Feel free to explore my repositories and follow along as I keep learning and building.* 🚀
 

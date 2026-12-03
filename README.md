@@ -59,6 +59,14 @@ I've worked on web applications, standalone desktop software, API integrations, 
 
 <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman&perline=5" alt="Development tools" />
 
+### Testing
+
+<img src="https://skillicons.dev/icons?i=cypress" width="48" alt="Cypress" title="Cypress" />&nbsp;
+<img src="assets/icons/nunit.png" width="48" alt="NUnit" title="NUnit" />&nbsp;
+<img src="assets/icons/xunit.png" width="48" alt="xUnit" title="xUnit" />&nbsp;
+<img src="assets/icons/flaui.png" width="48" alt="FlaUI" title="FlaUI" />&nbsp;
+<img src="https://skillicons.dev/icons?i=postman" width="48" alt="Postman" title="Postman" />
+
 ### Operating Systems
 
 <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,kali&perline=4" alt="Operating systems" />
@@ -107,7 +115,7 @@ This experience helped me develop both my technical skills and my ability to com
 
 <div align="center">
 
-<img src="assets/pixel-cat-scene.gif" alt="Pixel art cat walking, napping, waking up and walking on" />
+<img src="assets/pixel-cat-scene.gif" alt="Pixel art black cat hopping into its bed for a nap, then hopping out and walking on" />
 
 *Thanks for visiting my profile! Feel free to explore my repositories and follow along as I keep learning and building.* 
 
